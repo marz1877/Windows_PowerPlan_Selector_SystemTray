@@ -1,0 +1,1 @@
+# Windows_PowerPlan_Selector_SystemTray
