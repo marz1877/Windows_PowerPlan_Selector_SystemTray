@@ -6,7 +6,7 @@ $root = Split-Path -Parent $PSScriptRoot
 $source = Join-Path $root 'Native\PowerSelector.cpp'
 $output = Join-Path $root 'PowerSelector.exe'
 
-$vcvars = 'D:\2 Apps\Windows\4.B.2 Computer\VisualStudio18CE\VC\Auxiliary\Build\vcvars64.bat'
+$vcvars = '..\VisualStudio18CE\VC\Auxiliary\Build\vcvars64.bat'
 if (-not (Test-Path -LiteralPath $vcvars)) {
     throw "vcvars64.bat not found at $vcvars. Point this script at your Visual Studio install."
 }
